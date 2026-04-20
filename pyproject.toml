@@ -1,0 +1,29 @@
+[project]
+name = "graphcode"
+version = "0.1.0"
+description = "AI-powered code documentation toolkit"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.0",
+    "pathspec>=0.12",
+    "tree-sitter>=0.25",
+    "tree-sitter-python>=0.25",
+    "tree-sitter-javascript>=0.25",
+    "tree-sitter-typescript>=0.23",
+    "tree-sitter-go>=0.25",
+    "tree-sitter-rust>=0.24",
+]
+
+[project.scripts]
+graphcode = "graphcode.cli:main"
+
+[tool.poetry]
+packages = [{include = "graphcode", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
